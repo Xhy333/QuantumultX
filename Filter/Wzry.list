@@ -24,19 +24,19 @@
 
 
 # ===== 窄规则：王者荣耀相关 =====
-HOST,apm3437-3-1258344700.cos.ap-nanjing-dev.myqcloud.com,GAME
-HOST,apm3437-7-1258344700.cos.ap-nanjing-dev.myqcloud.com,GAME
-HOST,dir.1212338883-2-1.gcloudsvcs.com,GAME
-HOST,download.2.1212338883.wz.gcloudgbs.com,GAME
-HOST,kf-ui.cdn-go.cn,GAME
-HOST,mmhead.c2c.wechat.com,GAME
-HOST,sgame-data-service-1252931805.cos.ap-nanjing.myqcloud.com,GAME
-HOST,smoba.ydcdn.tcdnos.com,GAME
-HOST-SUFFIX,anticheatexpert.com,GAME
-HOST-SUFFIX,gcloudsdk.com,GAME
+HOST,apm3437-3-1258344700.cos.ap-nanjing-dev.myqcloud.com,DIRECT
+HOST,apm3437-7-1258344700.cos.ap-nanjing-dev.myqcloud.com,DIRECT
+HOST,dir.1212338883-2-1.gcloudsvcs.com,DIRECT
+HOST,download.2.1212338883.wz.gcloudgbs.com,DIRECT
+HOST,kf-ui.cdn-go.cn,DIRECT
+HOST,mmhead.c2c.wechat.com,DIRECT
+HOST,sgame-data-service-1252931805.cos.ap-nanjing.myqcloud.com,DIRECT
+HOST,smoba.ydcdn.tcdnos.com,DIRECT
+HOST-SUFFIX,anticheatexpert.com,DIRECT
+HOST-SUFFIX,gcloudsdk.com,DIRECT
 
 # ===== 偏大范围：腾讯图片/Logo 资源 =====
-HOST-SUFFIX,qlogo.cn,BIG
+HOST-SUFFIX,qlogo.cn,DIRECT
 
 # ===== 超大范围：不建议走代理 =====
 HOST-SUFFIX,qq.com,DIRECT
