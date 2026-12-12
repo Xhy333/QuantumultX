@@ -23,7 +23,8 @@
 
 
 
-# ===== 窄规则：王者荣耀相关 =====
+[filter_local]
+# ===== 精确域名（原规则，保留）=====
 HOST,apm3437-3-1258344700.cos.ap-nanjing-dev.myqcloud.com,DIRECT
 HOST,apm3437-7-1258344700.cos.ap-nanjing-dev.myqcloud.com,DIRECT
 HOST,dir.1212338883-2-1.gcloudsvcs.com,DIRECT
@@ -32,12 +33,22 @@ HOST,kf-ui.cdn-go.cn,DIRECT
 HOST,mmhead.c2c.wechat.com,DIRECT
 HOST,sgame-data-service-1252931805.cos.ap-nanjing.myqcloud.com,DIRECT
 HOST,smoba.ydcdn.tcdnos.com,DIRECT
-HOST-SUFFIX,anticheatexpert.com,DIRECT
-HOST-SUFFIX,gcloudsdk.com,DIRECT
 
-# ===== 偏大范围：腾讯图片/Logo 资源 =====
-HOST-SUFFIX,qlogo.cn,DIRECT
+# ===== 专用后缀（覆盖同业务不同子域名）=====
+HOST-SUFFIX,smoba.qq.com,DIRECT          # 登录/核心业务（iqq, iwx, guest 等子域）
+HOST-SUFFIX,tcdnos.com,DIRECT             # 游戏更新/资源分发 CDN（tyyy, ajy 等子域）
+HOST-SUFFIX,gcloudgbs.com,DIRECT           # 游戏下载 CDN
+HOST-SUFFIX,gcloudsvcs.com,DIRECT          # 云服务目录/资源分发
 
-# ===== 超大范围：不建议走代理 =====
-HOST-SUFFIX,qq.com,DIRECT
-HOST-SUFFIX,tencent.com,DIRECT
+# ===== 反作弊与游戏 SDK（较窄，建议保留）=====
+HOST-SUFFIX,anticheatexpert.com,DIRECT     # 反作弊服务
+HOST-SUFFIX,gcloudsdk.com,DIRECT           # 游戏 SDK / 网络调度
+
+# ===== 游戏通用但范围可控的后缀（可选，增加覆盖）=====
+# 以下会命中部分其他游戏，但范围远小于 qq.com / tencent.com
+# 如果发现误直连了其他游戏且影响使用，可逐条注释掉
+HOST-SUFFIX,tencentgames.com,DIRECT        # 游戏主域名
+HOST-SUFFIX,gtimg.cn,DIRECT                # 游戏静态资源（game.gtimg.cn 等）
+HOST-SUFFIX,down-update.qq.com,DIRECT      # 更新服务（精确到该子域，非整个 qq.com）
+HOST-SUFFIX,msdk.qq.com,DIRECT             # 游戏 MSDK（登录/统计）
+HOST-SUFFIX,tdm.qq.com,DIRECT              # 游戏数据/通信
