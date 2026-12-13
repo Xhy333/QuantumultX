@@ -5,15 +5,14 @@
 @Date: 2026.12.13
 ------------------------------------------
 📌 QuantumultX 配置：
-   [MITM]
-   hostname = *.app.weimobcloud.com, capi.weimobcloud.com
+    [MITM]
+    hostname = *.weimobcloud.com, *.weimob.com, *.weimobwmc.com, weimobcloud.com, weimob.com
 
-   [rewrite_local]
-   ^https:\/\/[\w\-]+\.app\.weimobcloud\.com\/h5\/ url script-request-header Tangdaren.js
-   ^https:\/\/capi\.weimobcloud\.com\/h5\/ url script-request-header Tangdaren.js
-
-   [task_local]
-   0 7 * * * Tangdaren.js
+    [rewrite_local]
+    ^https?:\/\/.*\/h5\/ url script-request-header Tangdaren.js
+    ^https?:\/\/.*\/h5\/open\/login url script-response-body Tangdaren.js
+    [task_local]
+    0 7 * * * Tangdaren.js
 
 
 
