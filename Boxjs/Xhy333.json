@@ -380,6 +380,91 @@
           }
         ]
       },{
+  "id": "Xhy333_Tangdaren",
+  "name": "统一汤小嘟养成记",
+  "author": "@Xhy333",
+  "repo": "",
+  "icons": [
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/Tangdaren.png",
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/Tangdaren.png"
+  ],
+  "keys": [
+    "QH_TDR",
+    "QH_TDR_autoInteract",
+    "QH_TDR_autoShare",
+    "QH_TDR_autoCollectFull",
+    "QH_TDR_autoDrawBox",
+    "QH_TDR_concurrency",
+    "QH_TDR_autoExchange",
+    "QH_TDR_exchangeProductId",
+    "QH_TDR_exchangeInfo"
+  ],
+  "settings": [
+    {
+      "id": "QH_TDR",
+      "name": "账号WID",
+      "val": "",
+      "type": "text",
+      "desc": "wid（微盟WID，纯数字）。打开小程序自动抓取写入；多账号用&分隔，也可写 wid#token 强制用缓存token"
+    },
+    {
+      "id": "QH_TDR_autoInteract",
+      "name": "自动互动",
+      "val": true,
+      "type": "boolean",
+      "desc": "每日打扫/喂食/抚摸/喂水各1次；关掉只读状态不动作"
+    },
+    {
+      "id": "QH_TDR_autoShare",
+      "name": "自动分享",
+      "val": true,
+      "type": "boolean",
+      "desc": "自动完成分享任务领嘟嘟币"
+    },
+    {
+      "id": "QH_TDR_autoCollectFull",
+      "name": "满级留养图鉴",
+      "val": true,
+      "type": "boolean",
+      "desc": "满级小猪自动留养至图鉴腾出栏位；关掉则需手动选留养/出栏"
+    },
+    {
+      "id": "QH_TDR_autoDrawBox",
+      "name": "自动开盲盒",
+      "val": true,
+      "type": "boolean",
+      "desc": "栏位空且嘟嘟币≥盲盒价才开；想攒币换礼品就关掉"
+    },
+    {
+      "id": "QH_TDR_concurrency",
+      "name": "并发数",
+      "val": 3,
+      "type": "number",
+      "desc": "多账号同时跑几个，1=串行，建议2-3"
+    },
+    {
+      "id": "QH_TDR_autoExchange",
+      "name": "自动兑换",
+      "val": false,
+      "type": "boolean",
+      "desc": "开启后会真下单，必须填商品ID和下面的领取信息"
+    },
+    {
+      "id": "QH_TDR_exchangeProductId",
+      "name": "兑换商品ID",
+      "val": "",
+      "type": "text",
+      "desc": "从通知里「[id]名称 价格」抄，只填id本体，如 p2"
+    },
+    {
+      "id": "QH_TDR_exchangeInfo",
+      "name": "领取人/收货信息",
+      "val": "",
+      "type": "textarea",
+      "desc": "{\"recipientName\":\"\",\"recipientMobile\":\"\",\"identityCardNo\":\"\",\"provinceCode\":\"\",\"provinceName\":\"\",\"cityCode\":\"\",\"cityName\":\"\",\"districtCode\":\"\",\"districtName\":\"\",\"detailAddress\":\"\"}"
+    }
+  ]
+},{
         "id": "Xhy333_Bfyqgg",
         "name": "播放源去广告",
         "author": "@Xhy333",
