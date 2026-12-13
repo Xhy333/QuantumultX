@@ -10,7 +10,8 @@
 
     [rewrite_local]
     ^https?:\/\/.*\/h5\/ url script-request-header Tangdaren.js
-    ^https?:\/\/.*\/h5\/open\/login url script-response-body Tangdaren.js
+    ^https?:\/\/.*\/h5\/ url script-response-body Tangdaren.js
+    
     [task_local]
     0 7 * * * Tangdaren.js
 
