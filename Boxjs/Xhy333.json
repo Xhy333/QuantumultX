@@ -395,9 +395,7 @@
     "QH_TDR_autoCollectFull",
     "QH_TDR_autoDrawBox",
     "QH_TDR_concurrency",
-    "QH_TDR_autoExchange",
-    "QH_TDR_exchangeProductId",
-    "QH_TDR_exchangeInfo"
+    "QH_TDR_showExchange"
   ],
   "settings": [
     {
@@ -443,25 +441,11 @@
       "desc": "多账号同时跑几个，1=串行，建议2-3"
     },
     {
-      "id": "QH_TDR_autoExchange",
-      "name": "自动兑换",
-      "val": false,
+      "id": "QH_TDR_showExchange",
+      "name": "显示兑换列表",
+      "val": true,
       "type": "boolean",
-      "desc": "开启后会真下单，必须填商品ID和下面的领取信息"
-    },
-    {
-      "id": "QH_TDR_exchangeProductId",
-      "name": "兑换商品ID",
-      "val": "",
-      "type": "text",
-      "desc": "从通知里「[id]名称 价格」抄，只填id本体，如 p2"
-    },
-    {
-      "id": "QH_TDR_exchangeInfo",
-      "name": "领取人/收货信息",
-      "val": "",
-      "type": "textarea",
-      "desc": "{\"recipientName\":\"\",\"recipientMobile\":\"\",\"identityCardNo\":\"\",\"provinceCode\":\"\",\"provinceName\":\"\",\"cityCode\":\"\",\"cityName\":\"\",\"districtCode\":\"\",\"districtName\":\"\",\"detailAddress\":\"\"}"
+      "desc": "报告里列出币够的礼品 [id]名称 价格，仅查询不下单"
     }
   ]
 },{
