@@ -15,7 +15,7 @@
    [task_local]
    0 7 * * * Tangdaren.js
 
-   远程重写抓包：https://raw.githubusercontent.com/Xhy333/QuantumultX/refs/heads/main/ZDH/Tangdaren.js
+
 
     BoxJs配置：https://raw.githubusercontent.com/Xhy333/QuantumultX/main/Boxjs/Xhy333.json
 
