@@ -8,12 +8,21 @@
     [MITM]
     hostname = *.weimobcloud.com, *.weimob.com, *.weimobwmc.com, weimobcloud.com, weimob.com
 
+    #本地
     [rewrite_local]
     ^https?:\/\/.*\/h5\/ url script-request-header Tangdaren.js
     ^https?:\/\/.*\/h5\/ url script-response-body Tangdaren.js
-    
+
     [task_local]
     0 7 * * * Tangdaren.js
+
+    #远程
+    [rewrite_local]
+    ^https?:\/\/.*\/h5\/ url script-request-header https://raw.githubusercontent.com/Xhy333/QuantumultX/refs/heads/main/ZDH/Tangdaren.js
+    ^https?:\/\/.*\/h5\/ url script-response-body https://raw.githubusercontent.com/Xhy333/QuantumultX/refs/heads/main/ZDH/Tangdaren.js
+
+    [task_local]
+    0 7 * * * https://raw.githubusercontent.com/Xhy333/QuantumultX/refs/heads/main/ZDH/Tangdaren.js, tag=汤小嘟养成记, enabled=true
 
 
 
