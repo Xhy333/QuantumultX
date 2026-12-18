@@ -22,8 +22,7 @@
     ^https?:\/\/.*\/h5\/ url script-response-body https://raw.githubusercontent.com/Xhy333/QuantumultX/refs/heads/main/ZDH/Tangdaren.js
 
     [task_local]
-    0 7 * * * https://raw.githubusercontent.com/Xhy333/QuantumultX/refs/heads/main/ZDH/Tangdaren.js, tag=汤小嘟养成记, enabled=true
-
+    0 7 * * * https://raw.githubusercontent.com/Xhy333/QuantumultX/refs/heads/main/ZDH/Tangdaren.js, tag=汤小嘟养成记, img-url=https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/Tangdaren.png, enabled=true
 
 
     BoxJs配置：https://raw.githubusercontent.com/Xhy333/QuantumultX/main/Boxjs/Xhy333.json
