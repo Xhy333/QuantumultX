@@ -5,6 +5,6 @@ host, api.pingmeapp.net, direct
 host, api.pingme.tel, direct
 
 # 如果上面精确域名仍被 reject，再启用下面更宽的三条：
-# host-suffix, wetalkapp.com, direct
-# host-suffix, pingmeapp.net, direct
-# host-suffix, pingme.tel, direct
+host-suffix, wetalkapp.com, direct
+host-suffix, pingmeapp.net, direct
+host-suffix, pingme.tel, direct
