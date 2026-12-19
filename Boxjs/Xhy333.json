@@ -458,6 +458,7 @@
     "QH_YH_autoSign",
     "QH_YH_showCoupon",
     "QH_YH_showActivity",
+    "QH_YH_showOrchard",
     "QH_YH_concurrency",
     "QH_YH_delay",
     "QH_YH_DEBUG",
@@ -493,6 +494,13 @@
       "val": "true",
       "type": "boolean",
       "desc": "报告里显示签到活动 ID 与营销项数量"
+    },
+    {
+      "id": "QH_YH_showOrchard",
+      "name": "萌萌种树（积分游戏）",
+      "val": "true",
+      "type": "boolean",
+      "desc": "自动领取树苗、领水、任务奖励、浇水、成熟兑奖（需在小程序里打开一次种树页面以捕获活动参数）"
     },
     {
       "id": "QH_YH_concurrency",
