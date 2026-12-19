@@ -449,6 +449,88 @@
     }
   ]
 },{
+  "id": "Xhy333.YihangTangquan",
+  "name": "易航汤泉水汇",
+  "author": "Xhy333",
+  "description": "易航汤泉水汇（微盟微商城小程序 wxf3f436ba9bd4be7b）多账号自动签到 + 积分/优惠券状态监测",
+  "keys": [
+    "QH_YH",
+    "QH_YH_autoSign",
+    "QH_YH_showCoupon",
+    "QH_YH_showActivity",
+    "QH_YH_concurrency",
+    "QH_YH_delay",
+    "QH_YH_DEBUG",
+    "QH_YH_bosId",
+    "QH_YH_vid"
+  ],
+  "settings": [
+    {
+      "id": "QH_YH",
+      "name": "账号列表 (wid)",
+      "val": "",
+      "type": "textarea",
+      "desc": "微盟 WID，多个用 & 分隔；抓包后自动写入。也可填 wid#token 强制指定 token；只抓到 token 时自动存 #token。",
+      "placeholder": "1234567890&9876543210"
+    },
+    {
+      "id": "QH_YH_autoSign",
+      "name": "自动签到",
+      "val": "true",
+      "type": "boolean",
+      "desc": "每日自动执行签到（默认开启）"
+    },
+    {
+      "id": "QH_YH_showCoupon",
+      "name": "查询优惠券",
+      "val": "true",
+      "type": "boolean",
+      "desc": "报告里显示可用优惠券数量与名称（只读）"
+    },
+    {
+      "id": "QH_YH_showActivity",
+      "name": "查询活动信息",
+      "val": "true",
+      "type": "boolean",
+      "desc": "报告里显示签到活动 ID 与营销项数量"
+    },
+    {
+      "id": "QH_YH_concurrency",
+      "name": "并发数",
+      "val": "2",
+      "type": "number",
+      "desc": "多账号并发数，1 = 串行（默认 2，范围 1-10）"
+    },
+    {
+      "id": "QH_YH_delay",
+      "name": "请求间隔(ms)",
+      "val": "1200",
+      "type": "number",
+      "desc": "同一账号相邻请求间隔，默认 1200ms"
+    },
+    {
+      "id": "QH_YH_DEBUG",
+      "name": "调试日志",
+      "val": "false",
+      "type": "boolean",
+      "desc": "开启后输出抓包与接口调试信息"
+    },
+    {
+      "id": "QH_YH_bosId",
+      "name": "bosId（默认即可）",
+      "val": "4021786232885",
+      "type": "string",
+      "desc": "商户 bosId，抓包会自动更新 CK 缓存；一般无需修改"
+    },
+    {
+      "id": "QH_YH_vid",
+      "name": "vid（默认即可）",
+      "val": "6016282474885",
+      "type": "string",
+      "desc": "门店 vid，抓包会自动更新 CK 缓存；一般无需修改"
+    }
+  ]
+},{
         "id": "Xhy333_Bfyqgg",
         "name": "播放源去广告",
         "author": "@Xhy333",
