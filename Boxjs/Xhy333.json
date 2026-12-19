@@ -459,11 +459,21 @@
     "QH_YH_showCoupon",
     "QH_YH_showActivity",
     "QH_YH_showOrchard",
+    "QH_YH_autoWater",
+    "QH_YH_treeType",
+    "QH_YH_treeId",
+    "QH_YH_waterDelay",
     "QH_YH_concurrency",
     "QH_YH_delay",
     "QH_YH_DEBUG",
     "QH_YH_bosId",
-    "QH_YH_vid"
+    "QH_YH_vid",
+    "QH_YH_quiet",
+    "QH_YH_hdProdVer",
+    "QH_YH_vidTicket",
+    "QH_YH_pvid",
+    "QH_YH_lat",
+    "QH_YH_lng"
   ],
   "settings": [
     {
@@ -471,7 +481,7 @@
       "name": "账号列表 (wid)",
       "val": "",
       "type": "textarea",
-      "desc": "微盟 WID，多个用 & 分隔；抓包后自动写入。也可填 wid#token 强制指定 token；只抓到 token 时自动存 #token。",
+      "desc": "微盟 WID，多个账号用 & 分隔（如 1234567890&9876543210；每个账号的 token 单独缓存在 QH_YH_CK_<wid>）。也可填 wid#token 强制指定。切换微信账号后打开一次小程序即可自动抓取新账号并追加。只抓到 token 会存成 #token 占位，进入会员/签到页后自动补全 wid。",
       "placeholder": "1234567890&9876543210"
     },
     {
@@ -501,6 +511,34 @@
       "val": "true",
       "type": "boolean",
       "desc": "自动领取树苗、领水、任务奖励、浇水、成熟兑奖（需在小程序里打开一次种树页面以捕获活动参数）"
+    },
+    {
+      "id": "QH_YH_autoWater",
+      "name": "自动浇水（有水量就浇）",
+      "val": "true",
+      "type": "boolean",
+      "desc": "有水量且有进店上下文时自动浇水直到成熟；进店上下文为空时自动暂缓，避免水量被吞"
+    },
+    {
+      "id": "QH_YH_treeType",
+      "name": "选择树种",
+      "val": "苹果树",
+      "type": "string",
+      "desc": "没有成长中的树时领取的树种：可填 苹果树/柠檬树/柿子树/棉花树，或下标 0-3，或直接填 propId（数字≥4位）。默认苹果树。"
+    },
+    {
+      "id": "QH_YH_treeId",
+      "name": "指定树苗ID（可选，优先于树种）",
+      "val": "",
+      "type": "string",
+      "desc": "填 assetConf 返回的 propId，精确指定要种的树；留空则按 QH_YH_treeType 匹配。运行一次任务（QH_YH_DEBUG 开启时）可在种树那行看到「树苗:id:名称,id:名称...」列表。"
+    },
+    {
+      "id": "QH_YH_waterDelay",
+      "name": "浇水间隔(ms)",
+      "val": "800",
+      "type": "number",
+      "desc": "连续浇水时每次请求之间的间隔，默认 800ms（范围 200-3000）"
     },
     {
       "id": "QH_YH_concurrency",
@@ -536,6 +574,48 @@
       "val": "6016282474885",
       "type": "string",
       "desc": "门店 vid，抓包会自动更新 CK 缓存；一般无需修改"
+    },
+    {
+      "id": "QH_YH_quiet",
+      "name": "安静模式（无进展不推送）",
+      "val": "false",
+      "type": "boolean",
+      "desc": "开启后，只有签到成功/领水/领任务/浇水/兑奖/报错时推送；适合把任务设为每 20-30 分钟运行一次"
+    },
+    {
+      "id": "QH_YH_hdProdVer",
+      "name": "种树进店 productVersionId（可留空）",
+      "val": "",
+      "type": "string",
+      "desc": "进店接口 getRecommendVidInfo 可选的 productVersionId；留空不传"
+    },
+    {
+      "id": "QH_YH_vidTicket",
+      "name": "进店票据 x-cmssdk-vidticket（可留空）",
+      "val": "",
+      "type": "string",
+      "desc": "进店接口拿不到时手动填写 App 上报里的 recommendticket（如 recommend_1_11_62r6y）；配合 QH_YH_pvid 一起用"
+    },
+    {
+      "id": "QH_YH_pvid",
+      "name": "进店 pvid（可留空）",
+      "val": "",
+      "type": "string",
+      "desc": "x-wmsdk-vid 请求头的值；进店接口返回后会自动使用，留空即可"
+    },
+    {
+      "id": "QH_YH_lat",
+      "name": "进店定位纬度（可选）",
+      "val": "",
+      "type": "string",
+      "desc": "留空则用 IP 粗略定位；填门店/所在城市纬度即可"
+    },
+    {
+      "id": "QH_YH_lng",
+      "name": "进店定位经度（可选）",
+      "val": "",
+      "type": "string",
+      "desc": "留空则用 IP 粗略定位；填门店/所在城市经度即可"
     }
   ]
 },{
