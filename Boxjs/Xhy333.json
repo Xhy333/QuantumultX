@@ -707,7 +707,7 @@
           }
         ]
       },{
-  "id": "Xhy333_PingMe",
+  "id": "zenmofeishi_pingme",
   "name": "PingMe 签到与视频奖励",
   "author": "@ZenMoFeiShi",
   "repo": "",
@@ -726,7 +726,7 @@
       "name": "指定策略组",
       "val": "",
       "type": "string",
-      "desc": "填写 Quantumult X 策略组名（区分大小写，如：节点选择）。留空走 QX 默认出口。"
+      "desc": "填 Quantumult X 策略组名称（区分大小写，如：节点选择）。留空走 QX 默认出口。"
     },
     {
       "id": "pingme_qx_inviter",
@@ -743,8 +743,7 @@
       "autoGrow": true,
       "desc": "脚本自动保存的多账号 CK，一般不要手动改；清空后重新打开 PingMe 小程序我的页捕获。"
     }
-  ],
-  "script": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pingme.js"
+  ]
 },{
     "id": "Xhy333_Yyshjspcx",
     "name": "阴阳师绘卷查询",
