@@ -811,12 +811,12 @@
         }
     ]
 },{
-  "id": "wetalk_qx",
-  "name": "WeTalk 签到",
-  "author": "@ZenmoFeiShi",
-  "repo": "https://github.com/ZenmoFeiShi/Qx",
+  "id": "Xhy333_WeTalk",
+  "name": "WeTalk签到",
+  "author": "@Xhy333",
+  "repo": "https://github.com/Xhy333/QuantumultX",
   "icons": [
-    "https://raw.githubusercontent.com/mosenwoek/icons/refs/heads/main/WeTalk.png"
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/WeTalk.png"
   ],
   "keys": [
     "wetalk_qx_policy",
