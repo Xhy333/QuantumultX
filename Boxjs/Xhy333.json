@@ -810,6 +810,44 @@
             "desc": "是否开启大咖荐书消息盒子"
         }
     ]
+},{
+  "id": "zenmofeishi_pingme",
+  "name": "PingMe 签到与视频奖励",
+  "author": "TG@ZenMoFiShi",
+  "repo": "",
+  "icons": [
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/PingMe.png",
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/PingMe.png"
+  ],
+  "keys": [
+    "pingme_qx_policy",
+    "pingme_qx_inviter",
+    "pingme_qx_accounts_v3"
+  ],
+  "settings": [
+    {
+      "id": "pingme_qx_policy",
+      "name": "指定策略组",
+      "val": "",
+      "type": "string",
+      "desc": "填 Quantumult X 策略组名（区分大小写，如：节点选择）。留空走 QX 默认出口。"
+    },
+    {
+      "id": "pingme_qx_inviter",
+      "name": "邀请码",
+      "val": "",
+      "type": "string",
+      "desc": "可选。留空不覆盖脚本自动捕获的邀请码。"
+    },
+    {
+      "id": "pingme_qx_accounts_v3",
+      "name": "已捕获账号数据",
+      "val": "",
+      "type": "textarea",
+      "autoGrow": true,
+      "desc": "脚本自动保存的多账号 CK，一般不要手动改；清空后重新打开 PingMe 小程序我的页捕获。"
+    }
+  ]
 }
     ]
   }
