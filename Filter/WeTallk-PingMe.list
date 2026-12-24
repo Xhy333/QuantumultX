@@ -8,3 +8,7 @@ host, api.pingme.tel, direct
 host-suffix, wetalkapp.com, direct
 host-suffix, pingmeapp.net, direct
 host-suffix, pingme.tel, direct
+
+# 新增：关键词匹配所有含 pingme 的域名
+host-keyword, pingme, direct
+
