@@ -849,7 +849,7 @@
   ]
 },{
   "id": "Xhy333_PingMe",
-  "name": "PingMe签到",
+  "name": "PingMe 签到",
   "author": "@Xhy333",
   "repo": "https://github.com/Xhy333/QuantumultX",
   "icons": [
@@ -874,14 +874,14 @@
       "val": "",
       "type": "textarea",
       "autoGrow": true,
-      "desc": "PingMe 账号的凭证数据。此数据由脚本抓包后自动写入，通常无需手动修改。"
+      "desc": "PingMe 账号的 Cookie/凭证数据。此数据由脚本抓包后自动写入，通常无需手动修改。"
     },
     {
       "id": "pingme_qx_inviter",
       "name": "邀请码",
       "val": "",
       "type": "text",
-      "desc": "可选。填写后，脚本在签到任务中会自动为你回填该邀请码。"
+      "desc": "可选。填写后，脚本在签到任务中会自动为你绑定该邀请人。"
     }
   ]
 }
