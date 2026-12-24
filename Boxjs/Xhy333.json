@@ -707,6 +707,53 @@
           }
         ]
       },{
+  "id": "zmfs.pingme",
+  "name": "PingMe 签到与视频奖励",
+  "author": "Xhy333",
+  "icon": "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/PingMe.png",
+  "description": "PingMe 每日签到、5 次视频奖励与邀请码回填（多账号，不改原脚本）。在 BoxJs 填策略组后点【同步策略到 QX】写入 QX 原生持久化；原脚本读取 pingme_qx_policy 指定策略组，留空走 QX 默认出口。",
+  "keys": [
+    "pingme_qx_policy",
+    "pingme_qx_inviter",
+    "pingme_qx_accounts_v3"
+  ],
+  "settings": [
+    {
+      "id": "pingme_qx_policy",
+      "name": "指定策略组",
+      "val": "",
+      "type": "string",
+      "desc": "填 Quantumult X 策略组名称（区分大小写，如：节点选择、新加坡节点）。留空则走 QX 默认网络出口。修改后点【同步策略到 QX】。",
+      "placeholder": "节点选择"
+    },
+    {
+      "id": "pingme_qx_inviter",
+      "name": "邀请码（可选）",
+      "val": "",
+      "type": "string",
+      "desc": "留空不会覆盖原脚本自动捕获的邀请码；填写后点【同步策略到 QX】写入。",
+      "placeholder": "留空则由脚本自动捕获"
+    }
+  ],
+  "scripts": [
+    {
+      "name": "同步策略到 QX",
+      "script": "(function(){function get(k){try{return String((typeof $.getval==='function'?$.getval(k):($.getdata?$.getdata(k):''))||'').trim();}catch(e){return '';}}var p=get('pingme_qx_policy');var inv=get('pingme_qx_inviter');try{if(p){$prefs.setValueForKey(p,'pingme_qx_policy');}else{if($prefs.removeValueForKey)$prefs.removeValueForKey('pingme_qx_policy');else $prefs.setValueForKey('','pingme_qx_policy');}}catch(e){if(p)$prefs.setValueForKey(p,'pingme_qx_policy');}if(inv){$prefs.setValueForKey(inv,'pingme_qx_inviter');}$notify('PingMe','已同步到 QX','策略组：'+(p||'默认出口')+(inv?' · 邀请码已同步':''));})();"
+    },
+    {
+      "name": "查看 QX 生效值",
+      "script": "(function(){var p=$prefs.valueForKey('pingme_qx_policy')||'';var inv=$prefs.valueForKey('pingme_qx_inviter')||'';var raw=$prefs.valueForKey('pingme_qx_accounts_v3')||'';var cnt=0;try{cnt=Object.keys(JSON.parse(raw||'{}')).length;}catch(e){}$notify('PingMe','QX 当前生效','策略组：'+(p||'默认出口')+'\\n邀请码：'+(inv||'未设置')+'\\n已捕获账号：'+cnt);})();"
+    },
+    {
+      "name": "清理账号直连标记",
+      "script": "(function(){var k='pingme_qx_accounts_v3';var raw=$prefs.valueForKey(k);if(!raw){$notify('PingMe','无账号数据','');return;}var s;try{s=JSON.parse(raw);}catch(e){return;}var n=0;Object.keys(s||{}).forEach(function(id){if(s[id]&&s[id].policy){delete s[id].policy;n++;}});$prefs.setValueForKey(JSON.stringify(s),k);$notify('PingMe','已清理直连标记','共 '+n+' 个账号，将重新按策略组/默认出口');})();"
+    },
+    {
+      "name": "清空已捕获账号",
+      "script": "(function(){try{if($prefs.removeValueForKey)$prefs.removeValueForKey('pingme_qx_accounts_v3');else $prefs.setValueForKey('{}','pingme_qx_accounts_v3');}catch(e){}$notify('PingMe','已清空账号','请重新打开 PingMe 小程序我的页捕获 CK');})();"
+    }
+  ]
+},{
     "id": "Xhy333_Yyshjspcx",
     "name": "阴阳师绘卷查询",
     "author": "@Xhy333",
