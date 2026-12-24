@@ -810,6 +810,52 @@
             "desc": "是否开启大咖荐书消息盒子"
         }
     ]
+},{
+  "id": "wetalk_qx",
+  "name": "WeTalk 签到",
+  "author": "@ZenmoFeiShi",
+  "repo": "https://github.com/ZenmoFeiShi/Qx",
+  "icons": [
+    "https://raw.githubusercontent.com/mosenwoek/icons/refs/heads/main/WeTalk.png"
+  ],
+  "keys": [
+    "wetalk_qx_policy",
+    "wetalk_notify",
+    "wetalk_cookie",
+    "wetalk_accounts"
+  ],
+  "settings": [
+    {
+      "id": "wetalk_qx_policy",
+      "name": "策略组选择",
+      "val": "",
+      "type": "text",
+      "desc": "填写 Quantumult X 中已有的策略组名称，脚本将使用该策略组进行网络请求（即变量 wetalk_qx_policy）"
+    },
+    {
+      "id": "wetalk_notify",
+      "name": "开启详细通知",
+      "val": false,
+      "type": "boolean",
+      "desc": "默认关闭；开启后签到结果会以更详细的方式推送"
+    },
+    {
+      "id": "wetalk_cookie",
+      "name": "会员 Cookie 数据",
+      "val": "",
+      "type": "textarea",
+      "autoGrow": true,
+      "desc": "WeTalk 登录凭证（由脚本抓包自动保存，也可手动粘贴）"
+    },
+    {
+      "id": "wetalk_accounts",
+      "name": "多账号数据",
+      "val": "",
+      "type": "textarea",
+      "autoGrow": true,
+      "desc": "多账号 Cookie 列表（脚本自动维护，一般无需手动填写）"
+    }
+  ]
 }
     ]
   }
