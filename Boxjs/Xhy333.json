@@ -847,6 +847,43 @@
       "desc": "可选。填写后，脚本在签到任务中会自动为你绑定该邀请人。"
     }
   ]
+},{
+  "id": "Xhy333_PingMe",
+  "name": "PingMe签到",
+  "author": "@Xhy333",
+  "repo": "https://github.com/Xhy333/QuantumultX",
+  "icons": [
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/PingMe.png"
+  ],
+  "keys": [
+    "pingme_qx_policy",
+    "pingme_qx_accounts_v3",
+    "pingme_qx_inviter"
+  ],
+  "settings": [
+    {
+      "id": "pingme_qx_policy",
+      "name": "策略组选择",
+      "val": "",
+      "type": "text",
+      "desc": "填写 Quantumult X 中已有的策略组名称，脚本将使用该策略组进行网络请求。留空则使用默认路由。"
+    },
+    {
+      "id": "pingme_qx_accounts_v3",
+      "name": "账号数据 (CK)",
+      "val": "",
+      "type": "textarea",
+      "autoGrow": true,
+      "desc": "PingMe 账号的凭证数据。此数据由脚本抓包后自动写入，通常无需手动修改。"
+    },
+    {
+      "id": "pingme_qx_inviter",
+      "name": "邀请码",
+      "val": "",
+      "type": "text",
+      "desc": "可选。填写后，脚本在签到任务中会自动为你回填该邀请码。"
+    }
+  ]
 }
     ]
   }
