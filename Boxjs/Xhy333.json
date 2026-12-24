@@ -707,42 +707,6 @@
           }
         ]
       },{
-  "id": "ZenMoFeiShi.PingMe",
-  "name": "PingMe 签到与视频奖励",
-  "author": "TG@ZenMoFeiShi",
-  "icon": "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/PingMe.png",
-  "description": "PingMe 每日签到与视频奖励（多账号）",
-  "keys": [
-    "pingme_qx_policy",
-    "pingme_qx_inviter",
-    "pingme_qx_accounts_v3"
-  ],
-  "settings": [
-    {
-      "id": "pingme_qx_policy",
-      "name": "指定策略组",
-      "val": "",
-      "type": "string",
-      "desc": "填 Quantumult X 策略组名称（区分大小写），如：节点选择。留空走 QX 默认出口。",
-      "placeholder": "节点选择"
-    },
-    {
-      "id": "pingme_qx_inviter",
-      "name": "邀请码",
-      "val": "",
-      "type": "string",
-      "desc": "可选，留空不覆盖脚本自动捕获的邀请码。",
-      "placeholder": "留空由脚本自动捕获"
-    },
-    {
-      "id": "pingme_qx_accounts_v3",
-      "name": "已捕获账号（谨慎修改）",
-      "val": "",
-      "type": "textarea",
-      "desc": "脚本自动保存的多账号 CK 数据，一般不要动；清空后重新打开 PingMe 小程序我的页捕获。"
-    }
-  ]
-},{
     "id": "Xhy333_Yyshjspcx",
     "name": "阴阳师绘卷查询",
     "author": "@Xhy333",
