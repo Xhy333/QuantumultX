@@ -812,7 +812,7 @@
     ]
 },{
   "id": "Xhy333_WeTalk",
-  "name": "WeTalk签到",
+  "name": "WeTalk 签到",
   "author": "@Xhy333",
   "repo": "https://github.com/Xhy333/QuantumultX",
   "icons": [
@@ -820,9 +820,8 @@
   ],
   "keys": [
     "wetalk_qx_policy",
-    "wetalk_notify",
-    "wetalk_cookie",
-    "wetalk_accounts"
+    "wetalk_qx_accounts_v3",
+    "wetalk_qx_inviter"
   ],
   "settings": [
     {
@@ -830,30 +829,22 @@
       "name": "策略组选择",
       "val": "",
       "type": "text",
-      "desc": "填写 Quantumult X 中已有的策略组名称，脚本将使用该策略组进行网络请求（即变量 wetalk_qx_policy）"
+      "desc": "填写 Quantumult X 中已有的策略组名称，脚本将使用该策略组进行网络请求。留空则使用默认路由。"
     },
     {
-      "id": "wetalk_notify",
-      "name": "开启详细通知",
-      "val": false,
-      "type": "boolean",
-      "desc": "默认关闭；开启后签到结果会以更详细的方式推送"
-    },
-    {
-      "id": "wetalk_cookie",
-      "name": "会员 Cookie 数据",
+      "id": "wetalk_qx_accounts_v3",
+      "name": "账号数据 (CK)",
       "val": "",
       "type": "textarea",
       "autoGrow": true,
-      "desc": "WeTalk 登录凭证（由脚本抓包自动保存，也可手动粘贴）"
+      "desc": "WeTalk 账号的 Cookie/凭证数据。此数据由脚本抓包后自动写入，通常无需手动修改。"
     },
     {
-      "id": "wetalk_accounts",
-      "name": "多账号数据",
+      "id": "wetalk_qx_inviter",
+      "name": "邀请码",
       "val": "",
-      "type": "textarea",
-      "autoGrow": true,
-      "desc": "多账号 Cookie 列表（脚本自动维护，一般无需手动填写）"
+      "type": "text",
+      "desc": "可选。填写后，脚本在签到任务中会自动为你绑定该邀请人。"
     }
   ]
 }
