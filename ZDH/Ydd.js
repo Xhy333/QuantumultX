@@ -5,10 +5,10 @@
 @Version：2.0.0
 @Desc：一点点奶茶（alittleTea+）小程序每日签到与连签天数奖励核对、自动补签（仅消耗已有次数、不自动下单）、订阅保持50积分领取与分享积分任务（周上限100积分），自动获取并用 openid+unionid 自动刷新 CK（打开小程序我的/签到页一次即可捕获）
 [rewrite_local]
-^https:\/\/crmapi\.alittle-group\.cn\/ url script-request-header https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/alittle_sign.js?v=1.0.0
+^https:\/\/crmapi\.alittle-group\.cn\/ url script-request-header https://raw.githubusercontent.com/Xhy333/QuantumultX/refs/heads/main/ZDH/Ydd.js
 
 [task_local]
-38 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/alittle_sign.js?v=1.0.0, tag=一点点奶茶签到, enabled=true
+38 8 * * * https://raw.githubusercontent.com/Xhy333/QuantumultX/refs/heads/main/ZDH/Ydd.js, tag=一点点奶茶签到, enabled=true, img-url=https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/Ydd.png
 
 [MITM]
 hostname = crmapi.alittle-group.cn
