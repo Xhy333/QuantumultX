@@ -814,8 +814,9 @@
   "id": "Xhy333_WeTalk",
   "name": "WeTalk 签到",
   "author": "@Xhy333",
-  "repo": "https://github.com/Xhy333/QuantumultX",
+  "repo": "",
   "icons": [
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/WeTalk.png"
     "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/WeTalk.png"
   ],
   "keys": [
