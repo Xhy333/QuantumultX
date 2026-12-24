@@ -731,6 +731,39 @@
         }
     ]
 },{
+  "id": "ZenMoFeiShi_WeTalk_Policy",
+  "name": "WeTalk 策略组",
+  "author": "@ZenMoFeiShi",
+  "repo": "https://github.com/ZenmoFeiShi/Qx",
+  "keys": ["WT_POLICY"],
+  "settings": [
+    {
+      "id": "WT_POLICY",
+      "name": "策略组",
+      "val": "",
+      "type": "text",
+      "desc": "填写 Quantumult X 中的策略组名称，例如：节点选择 / Proxy / DIRECT"
+    }
+  ],
+  "script": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/wetalk.js"
+},
+{
+  "id": "ZenMoFeiShi_PingMe_Policy",
+  "name": "PingMe 策略组",
+  "author": "@ZenMoFeiShi",
+  "repo": "https://github.com/ZenmoFeiShi/Qx",
+  "keys": ["PM_POLICY"],
+  "settings": [
+    {
+      "id": "PM_POLICY",
+      "name": "策略组",
+      "val": "",
+      "type": "text",
+      "desc": "填写 Quantumult X 中的策略组名称，例如：节点选择 / Proxy / DIRECT"
+    }
+  ],
+  "script": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pingme.js"
+},{
     "id": "Xhy333_Qdds",
     "name": "起点读书1",
     "author": "@Xhy333",
