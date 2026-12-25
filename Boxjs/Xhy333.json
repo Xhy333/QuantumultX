@@ -905,6 +905,27 @@
       "desc": "茉莉奶白账号的登录态数据（含 token、门店ID、活动ID、手机号等）。由脚本抓包后自动写入，通常无需手动修改；如需重置登录态，可清空此框后重新打开小程序抓取。"
     }
   ]
+},{
+  "id": "Xhy333_Ydd",
+  "name": "一点点奶茶签到",
+  "author": "@Xhy333",
+  "repo": "https://github.com/Xhy333/QuantumultX",
+  "icons": [
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/Ydd.png"
+  ],
+  "keys": [
+    "alittle_qx_auth_v2"
+  ],
+  "settings": [
+    {
+      "id": "alittle_qx_auth_v2",
+      "name": "账号认证数据 (CK/Token)",
+      "val": "",
+      "type": "textarea",
+      "autoGrow": true,
+      "desc": "一点点奶茶的登录凭证（含 openid、unionid、token 等）。由脚本抓包后自动写入，通常无需手动修改；如需重置登录态，清空此框后重新打开小程序“我的/签到”页面即可重新捕获。"
+    }
+  ]
 }
     ]
   }
