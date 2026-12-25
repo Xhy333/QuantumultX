@@ -452,6 +452,11 @@
   "id": "Xhy333.YihangTangquan",
   "name": "易航汤泉水汇",
   "author": "Xhy333",
+  "repo": "",
+  "icons": [
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/YihangTangquan.png",
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/YihangTangquan.png"
+  ],
   "description": "易航汤泉水汇（微盟微商城小程序 wxf3f436ba9bd4be7b）多账号自动签到 + 积分/优惠券状态监测",
   "keys": [
     "QH_YH",
