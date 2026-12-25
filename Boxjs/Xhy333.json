@@ -473,7 +473,12 @@
     "QH_YH_vidTicket",
     "QH_YH_pvid",
     "QH_YH_lat",
-    "QH_YH_lng"
+    "QH_YH_lng",
+    "QH_YH_waterMin",
+    "QH_YH_waterBatch",
+    "QH_YH_waitWater",
+    "QH_YH_waitWaterMax",
+    "QH_YH_autoDraw"
   ],
   "settings": [
     {
@@ -616,6 +621,41 @@
       "val": "",
       "type": "string",
       "desc": "留空则用 IP 粗略定位；填门店/所在城市经度即可"
+    },
+    {
+      "id": "QH_YH_waterMin",
+      "name": "自动浇水最低水量（攒够才浇）",
+      "val": "10",
+      "type": "number",
+      "desc": "水量达到该值才自动浇水，避免只有 1-2 桶就浇"
+    },
+    {
+      "id": "QH_YH_waterBatch",
+      "name": "每轮最多浇几桶",
+      "val": "10",
+      "type": "number",
+      "desc": "水量够时每轮最多浇这么多桶，浇完等下一轮/下一小时领水"
+    },
+    {
+      "id": "QH_YH_waitWater",
+      "name": "脚本内等待领水CD结束",
+      "val": "false",
+      "type": "number",
+      "desc": "开启后，若领水处于 1 小时计时 CD 且剩余时间在等待上限内，脚本会等 CD 结束自动领水"
+    },
+    {
+      "id": "QH_YH_waitWaterMax",
+      "name": "等待领水CD上限(分钟)",
+      "val": "70",
+      "type": "number",
+      "desc": "超过该时间则不等待，留到下次运行"
+    },
+    {
+      "id": "QH_YH_autoDraw",
+      "name": "自动使用免费抽奖机会",
+      "val": "true",
+      "type": "boolean",
+      "desc": "每天有免费抽奖机会时自动抽（水/积分/谢谢参与），机会用完即停"
     }
   ]
 },{
