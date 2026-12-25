@@ -884,6 +884,27 @@
       "desc": "可选。填写后，脚本在签到任务中会自动为你绑定该邀请人。"
     }
   ]
+},{
+  "id": "Xhy333_Mlnb",
+  "name": "茉莉奶白签到",
+  "author": "@Xhy333",
+  "repo": "https://github.com/Xhy333/QuantumultX",
+  "icons": [
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/Mlnb.png"
+  ],
+  "keys": [
+    "mlnb_qx_state_v2"
+  ],
+  "settings": [
+    {
+      "id": "mlnb_qx_state_v2",
+      "name": "账号状态 (CK/Token)",
+      "val": "",
+      "type": "textarea",
+      "autoGrow": true,
+      "desc": "茉莉奶白账号的登录态数据（含 token、门店ID、活动ID、手机号等）。由脚本抓包后自动写入，通常无需手动修改；如需重置登录态，可清空此框后重新打开小程序抓取。"
+    }
+  ]
 }
     ]
   }
