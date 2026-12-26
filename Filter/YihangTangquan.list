@@ -1,0 +1,12 @@
+# 易航汤泉水汇 / 微盟微商城 QX 分流规则
+host, xapi.weimob.com, direct
+host, statistic.weimobdc.com, direct
+
+# 可选：宽松匹配
+# host-suffix, weimob.com, direct
+# host-suffix, weimobdc.com, direct
+
+# 可选：公网 IP 定位
+host-suffix, ipapi.co, direct
+host-suffix, ip-api.com, direct
+host-suffix, ipinfo.io, direct
