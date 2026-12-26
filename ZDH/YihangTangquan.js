@@ -1,6 +1,6 @@
 
    [MITM]
-   hostname = xapi.weimob.com
+   hostname = xapi.weimob.com,statistic.weimobdc.com
    [rewrite_local]
    ^https?:\/\/xapi\.weimob\.com\/api3\/ url script-request-header YihangTangquan.js
    ^https?:\/\/xapi\.weimob\.com\/api3\/ url script-response-body YihangTangquan.js
