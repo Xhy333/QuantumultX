@@ -971,6 +971,29 @@
       "desc": "一点点奶茶的登录凭证（含 openid、unionid、token 等）。由脚本抓包后自动写入，通常无需手动修改；如需重置登录态，清空此框后重新打开小程序“我的/签到”页面即可重新捕获。"
     }
   ]
+},{
+  "id": "Xhy333_Weigang",
+  "name": "卫岗牛奶签到",
+  "author": "@Xhy333",
+  "repo": "https://github.com/Xhy333/QuantumultX",
+  "icons": [
+    "https://raw.githubusercontent.com/Xhy333/QuantumultX/main/icon/Weigang.png"
+  ],
+  "keys": [
+    "weigang_qx_auth_v1",
+    "weigang_qx_seen_v1",
+    "weigang_qx_meta_v1"
+  ],
+  "settings": [
+    {
+      "id": "weigang_qx_auth_v1",
+      "name": "账号认证数据(CK/Token)",
+      "val": "",
+      "type": "textarea",
+      "autoGrow": true,
+      "desc": "卫岗牛奶的登录凭证(含login_ticket等)。由脚本抓包后自动写入，通常无需手动修改；如需重置登录态，清空此框后重新打开小程序「我的」或「签到」页面即可重新捕获。"
+    }
+  ]
 }
     ]
   }
