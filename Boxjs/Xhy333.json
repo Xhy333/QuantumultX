@@ -483,7 +483,10 @@
     "QH_YH_waterBatch",
     "QH_YH_waitWater",
     "QH_YH_waitWaterMax",
-    "QH_YH_autoDraw"
+    "QH_YH_autoDraw",
+    "QH_YH_REAL_NAME",
+    "QH_YH_PHONE",
+    "QH_YH_ZONE"
   ],
   "settings": [
     {
@@ -661,6 +664,27 @@
       "val": "true",
       "type": "boolean",
       "desc": "每天有免费抽奖机会时自动抽（水/积分/谢谢参与），机会用完即停"
+    },
+    {
+      "id": "QH_YH_REAL_NAME",
+      "name": "奖品领取姓名（必填，否则待领奖品不自动领取）",
+      "val": "",
+      "type": "string",
+      "desc": "果树成熟兑奖后奖品通常是「待领取」状态，需通过 prizeExchange 用姓名+手机号领取，积分才真正到账。不填则脚本只记录「发现 N 个待领奖品需姓名/手机号」并跳过。"
+    },
+    {
+      "id": "QH_YH_PHONE",
+      "name": "奖品领取手机号（必填）",
+      "val": "",
+      "type": "string",
+      "desc": "用于自动领取待领奖品（prizeExchange），与 QH_YH_REAL_NAME 配合使用。"
+    },
+    {
+      "id": "QH_YH_ZONE",
+      "name": "手机号区号",
+      "val": "0086",
+      "type": "string",
+      "desc": "默认 0086（中国大陆）；一般无需修改。"
     }
   ]
 },{
