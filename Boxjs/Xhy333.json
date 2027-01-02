@@ -484,6 +484,7 @@
     "QH_YH_waitWater",
     "QH_YH_waitWaterMax",
     "QH_YH_autoDraw",
+    "QH_YH_USER_INFO",
     "QH_YH_REAL_NAME",
     "QH_YH_PHONE",
     "QH_YH_ZONE"
@@ -666,22 +667,30 @@
       "desc": "每天有免费抽奖机会时自动抽（水/积分/谢谢参与），机会用完即停"
     },
     {
+      "id": "QH_YH_USER_INFO",
+      "name": "每账号奖品领取信息（wid#姓名#手机号#区号）",
+      "val": "",
+      "type": "textarea",
+      "desc": "按账号配置，多个用 & 分隔，格式：wid#姓名#手机号#区号。区号可省略默认 0086。例如：12265229771#张三#13800138000#0086&9876543210#李四#13900139000#0086。优先级高于下面全局 QH_YH_REAL_NAME/PHONE/ZONE；未配置的账号回退到全局。",
+      "placeholder": "12265229771#张三#13800138000#0086&9876543210#李四#13900139000#0086"
+    },
+    {
       "id": "QH_YH_REAL_NAME",
-      "name": "奖品领取姓名（必填，否则待领奖品不自动领取）",
+      "name": "全局奖品领取姓名（兜底，未在上方按账号配置时使用）",
       "val": "",
       "type": "string",
-      "desc": "果树成熟兑奖后奖品通常是「待领取」状态，需通过 prizeExchange 用姓名+手机号领取，积分才真正到账。不填则脚本只记录「发现 N 个待领奖品需姓名/手机号」并跳过。"
+      "desc": "果树成熟兑奖后奖品通常是「待领取」状态，需通过 prizeExchange 用姓名+手机号领取，积分才真正到账。仅当 QH_YH_USER_INFO 里没配该账号时才用这个兜底。"
     },
     {
       "id": "QH_YH_PHONE",
-      "name": "奖品领取手机号（必填）",
+      "name": "全局奖品领取手机号（兜底）",
       "val": "",
       "type": "string",
-      "desc": "用于自动领取待领奖品（prizeExchange），与 QH_YH_REAL_NAME 配合使用。"
+      "desc": "同上，全局兜底手机号。"
     },
     {
       "id": "QH_YH_ZONE",
-      "name": "手机号区号",
+      "name": "全局手机号区号（兜底）",
       "val": "0086",
       "type": "string",
       "desc": "默认 0086（中国大陆）；一般无需修改。"
